@@ -1,0 +1,33 @@
+IT AND EQUIPMENT ACCEPTABLE USE POLICY
+Effective Date: January 1, 2024
+Applies to: All employees, contractors, and temporary staff
+
+1. PURPOSE
+This policy defines acceptable use of the company's information technology resources, including computers, networks, software, email, and internet access. All employees must follow these guidelines to protect company data and maintain a secure work environment.
+
+2. EQUIPMENT PROVISION
+All full-time employees will be issued a company laptop (Windows or Mac, based on role requirements), a monitor, keyboard, mouse, and headset. Equipment must be returned in good condition upon termination of employment. Employees are responsible for reporting any hardware defects or damage to IT within 48 hours of discovery. Replacement equipment due to employee negligence may be subject to a deduction from the final paycheck.
+
+3. BRING YOUR OWN DEVICE (BYOD)
+Employees may use personal devices for work purposes only with prior written approval from IT. BYOD devices must have the company's mobile device management (MDM) software installed. Personal devices used for work must have a minimum password length of 8 characters, full-disk encryption enabled, and automatic screen lock set to 5 minutes or less. The company reserves the right to remotely wipe company data from BYOD devices upon termination.
+
+4. PASSWORD AND AUTHENTICATION
+All accounts must use multi-factor authentication (MFA) where available. Passwords must be at least 12 characters and include uppercase, lowercase, numbers, and special characters. Passwords must be changed every 90 days. Password managers (company-approved: LastPass or 1Password) must be used to manage credentials. Sharing passwords with anyone, including IT staff, is strictly prohibited.
+
+5. EMAIL AND COMMUNICATION
+Company email must be used primarily for business purposes. Occasional personal use is permitted but must not interfere with work duties. Employees must not open attachments or click links from unknown or suspicious senders. All company email communications may be monitored and archived in accordance with applicable law. Confidential company information must not be transmitted via unencrypted email.
+
+6. INTERNET AND NETWORK USAGE
+Internet access is provided for business purposes. Limited personal use is permitted during breaks. Accessing, downloading, or distributing inappropriate, illegal, or harmful content is strictly prohibited. Using company networks for personal commercial activities, cryptocurrency mining, or unauthorized server hosting is prohibited. VPN must be used when accessing company resources from outside the office.
+
+7. SOFTWARE AND LICENSING
+Only company-approved software may be installed on company devices. Employees may request new software through the IT portal; requests are reviewed within 5 business days. Pirated software or unlicensed applications must never be installed. Open-source software must be approved by IT before installation to ensure license compliance. Software that conflicts with security tools (antivirus, endpoint detection) is prohibited.
+
+8. DATA SECURITY AND HANDLING
+Company data must be stored on approved cloud platforms (OneDrive, SharePoint, or company servers) — never on local drives only. Confidential data must not be saved on USB drives, personal cloud storage, or external devices without encryption. Employees must lock their screens (Windows+L or Cmd+Ctrl+Q) whenever leaving their workstation unattended. Sensitive documents must be shredded before disposal.
+
+9. REPORTING SECURITY INCIDENTS
+Any suspected security breach, data loss, phishing attempt, or unauthorized access must be reported to IT Security within 1 hour of discovery via the security incident form on the intranet. Failure to report known security incidents is a violation of this policy. IT will investigate all reported incidents and provide a summary report to management within 5 business days.
+
+10. DISCIPLINARY ACTION
+Violations of this policy may result in disciplinary action, including suspension of IT privileges, formal warning, or termination of employment. Severe violations involving illegal activity will be reported to law enforcement. All employees must sign an acknowledgment of this policy upon hire and annually thereafter.

@@ -1,0 +1,20 @@
+# Company Policy Q&A Bot — Requirements
+# Python 3.10+
+
+# Embeddings: sentence-transformers (includes PyTorch)
+sentence-transformers>=2.2.0
+
+# Vector store: ChromaDB (persistent, local)
+chromadb>=0.4.0
+
+# Web interface
+streamlit>=1.28.0
+
+# API calls for LLM generation
+requests>=2.31.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# PDF support (optional — only needed if using PDF documents)
+PyPDF2>=3.0.0
